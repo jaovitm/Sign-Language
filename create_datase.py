@@ -18,7 +18,7 @@ if not os.path.exists(DATA_DIR):
     print(f"Data directory not existis at {DATA_DIR}")
     
 for dir in os.listdir(DATA_DIR):
-     for frame_path in os.listdir(os.path.join(DATA_DIR, dir))[:1]:
+     for frame_path in os.listdir(os.path.join(DATA_DIR, dir)):
         data_aux = []
         img = cv2.imread(os.path.join(DATA_DIR, dir, frame_path))
         img_rgb = cv2.cvtColor(img, cv2.COLOR_BGR2RGB)

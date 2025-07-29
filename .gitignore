@@ -107,6 +107,7 @@ dmypy.json
 *.joblib
 *.pkl
 *.sav
+*.pickle
 
 # VSCode
 .vscode/
